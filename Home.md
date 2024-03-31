@@ -56,3 +56,6 @@ Initiate Reset: While in Calibration Mode, press and hold the "Octave Down" butt
 Always confirm your adjustments before exiting Calibration Mode to ensure the
 desired tuning is achieved.</p>
 
+## Firmware and Updating
+<p>There are two different ways to update the firmware on the Slight Of Hand. One is using the Arduino IDE for those familiar with that process. The other is to use the compiled .hex file and upload using [AVRDUDESS application](https://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/). This is a fairly simple process and is documented on the maker's site. 
+
