@@ -57,6 +57,6 @@ Always confirm your adjustments before exiting Calibration Mode to ensure the
 desired tuning is achieved.</p>
 
 ## Firmware and Updating
-<p>There are two different ways to update the firmware on the Slight Of Hand. One is using the Arduino IDE for those familiar with that process. The other is to use the compiled .hex file and upload [AVRDUDESS application](https://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/)using AVRDUDESS application. This is a fairly simple process and is documented on the maker's site. 
+<p>There are two different ways to update the firmware on the Slight Of Hand. One is using the Arduino IDE for those familiar with that process. The other is to use the compiled .hex file and upload it using <a href="https://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/">AVRDUDESS application</a>.This is a fairly simple process and is documented on the maker's site. 
 
 ````
