@@ -14,15 +14,9 @@
 ![IMG_1540](https://github.com/seanrieger/Slight-Of-Hand-1U-Eurorack-CV-Keyboard-Module/assets/8561196/5dabd7d8-bc2f-4699-bec2-8ccc39dbeeba)
 
 
+
 ## Demo Video on YouTube:
-
-
-<a href="https://www.youtube.com/embed/VNrNzs5oINs?si=QZQ9BrWlgFNEdrL5
-" target="_blank"><img src="Images/E74A056D-7EC7-42C1-B53A-4E46C786F366.jpeg" 
-alt="YouTube Video featuring Slight Of Hand Module" width="240" height="180" border="10" /></a>
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/VNrNzs5oINs?si=QZQ9BrWlgFNEdrL5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
+[![YouTube Video Demo for Slight Of Hand](https://github.com/seanrieger/Slight-Of-Hand-1U-Eurorack-CV-Keyboard-Module/blob/e9b759a4b69ffd3406a895630b46fb3ee91cb3fc/Images/E74A056D-7EC7-42C1-B53A-4E46C786F366.jpeg)](https://www.youtube.com/embed/VNrNzs5oINs?si=QZQ9BrWlgFNEdrL5) 
 
 
 
