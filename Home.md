@@ -16,7 +16,7 @@
 
 ![IMG_1540](https://github.com/seanrieger/Slight-Of-Hand-1U-Eurorack-CV-Keyboard-Module/assets/8561196/5dabd7d8-bc2f-4699-bec2-8ccc39dbeeba)
 
-##Links
+## Links
 * [Listing on Modular Grid](https://www.modulargrid.net/e/other-unknown-slight-of-hand)
 * [Reverb Store](https://reverb.com/shop/seans-shop-244)
 * [FlatSix Modular on Instagram](https://www.instagram.com/flatsix.modular/)
