@@ -63,7 +63,7 @@ Always confirm your adjustments before exiting Calibration Mode to ensure the
 desired tuning is achieved.</p>
 
 ## Firmware and Updating
-<p>There are two different ways to update the firmware on the Slight Of Hand. Both require a USB connection from a computer to the Arduino Nano on the module. One is using the .ino file with Arduino IDE for those familiar with that process. The other is to use the compiled .hex file and upload it using <a href="https://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/">AVRDUDESS application</a>.This is a fairly simple process and is documented on the maker's site. (I will create a walkthrough video soon).</p> 
+<p>There are three different ways to update the firmware on the Slight Of Hand. All require a USB connection from a computer to the Arduino Nano on the module. One is using the .ino file with Arduino IDE for those familiar with that process. The other is to use the compiled .hex file and upload it using <a href="https://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/">AVRDUDESS application</a>.This is a fairly simple process and is documented on the maker's site. The final, is by far the easiest but requires the Chrome browser to install. You can <a href="https://seanrieger.github.io/Slight-Of-Hand-1U-Eurorack-CV-Keyboard-Module/">grab the latest firmware here if you are on Chrome.</a></p> 
 <p>The latest release can always be found here: <a href="https://github.com/seanrieger/Slight-Of-Hand-1U-Eurorack-CV-Keyboard-Module/releases">Slight Of Hand Releases</a>.</p>
 
 
