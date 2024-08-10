@@ -33,7 +33,7 @@
 <p>The Eurorack CV Keyboard Module features a Calibration Mode that allows users to fine-tune the voltage output for each note, ensuring precise pitch control. This mode is particularly useful for adjusting the module to align with specific musical tuning requirements or to compensate for hardware variances.</p>
 
 <h3>Entering Calibration Mode</h3>
-<P>Initiate Calibration Mode: Press and hold both the "Octave Up" and "Octave Down" buttons simultaneously for 2 seconds.
+<P>Initiate Calibration Mode: Press and hold both the "Octave Up" and "Octave Down" buttons simultaneously while powering on the module.
 Confirmation: The module indicates entry into Calibration Mode by setting the trigger output to HIGH. </P>
 
 <H3>Calibration Process</H3>
